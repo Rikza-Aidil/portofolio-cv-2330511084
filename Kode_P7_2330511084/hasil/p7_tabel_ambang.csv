@@ -1,0 +1,11 @@
+sumber,metode,normal,gelap,terang,kontras_rendah,bayangan,rerata IoU,rerata Dice
+mentah,Otsu Gray,0.987,0.984,0.986,0.91,0.379,0.849,0.895
+mentah,Otsu S,0.99,0.982,0.956,0.532,0.941,0.88,0.924
+mentah,adaptif Gray 401,0.666,0.731,0.629,0.513,0.664,0.641,0.776
+mentah,adaptif S 401,0.851,0.868,0.824,0.473,0.793,0.762,0.854
+mentah,global Gray 127,0.954,0.941,0.0,0.326,0.398,0.524,0.598
+praproses,Otsu Gray,0.989,0.986,0.99,0.984,0.41,0.872,0.911
+praproses,Otsu S,0.996,0.995,0.996,0.913,0.995,0.979,0.989
+praproses,adaptif Gray 401,0.889,0.939,0.807,0.764,0.688,0.818,0.896
+praproses,adaptif S 401,0.987,0.994,0.961,0.82,0.931,0.938,0.966
+praproses,global Gray 127,0.963,0.981,0.402,0.207,0.412,0.593,0.671

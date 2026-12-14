@@ -1,0 +1,9 @@
+citra,sumber,metode,jumlah,nampan,daun sehat,sekitar bercak
+teh_041,mentah,ORB,474,0.06,0.13,0.81
+teh_041,mentah,SIFT,316,0.28,0.46,0.26
+teh_041,praproses,ORB,351,0.02,0.05,0.93
+teh_041,praproses,SIFT,175,0.3,0.33,0.37
+teh_001,mentah,ORB,209,0.32,0.68,0.0
+teh_001,mentah,SIFT,273,0.42,0.58,0.0
+teh_001,praproses,ORB,31,0.16,0.84,0.0
+teh_001,praproses,SIFT,156,0.44,0.56,0.0
